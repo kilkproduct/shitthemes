@@ -36,7 +36,7 @@ export default plugin({
             }),
 
             background: {
-                path: 'https://media1.tenor.com/m/NRVHnuQBT-EAAAAd/seal-clap.gif',
+                path: 'assets/seal-clap_1796049360581.gif',
                 opacity: 0.35,
                 blur: 0,
                 dimming: 0.15,
