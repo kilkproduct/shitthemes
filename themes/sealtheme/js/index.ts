@@ -4,12 +4,12 @@
 export default plugin({
     preInit({ themes }) {
         themes.registerGroup('kilk', {
-            name: 'Seal Paradise',
-            description: 'A peaceful Arctic ocean palette.',
+            name: 'sealtheme',
+            description: '🦭🦭🦭🦭🦭🦭🦭🦭🦭',
         });
 
-        themes.registerTheme('kilk', 'seal-paradise', {
-            name: 'Seal Paradise',
+        themes.registerTheme('kilk', 'seal🦭🦭🦭', {
+            name: 'sealtheme',
             getColors: () => ({
                 semantic: {
                     dark: {
