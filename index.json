@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "name": "My Plugin Repository",
-  "description": "Example plugin repository from the Valenced plugin template.",
+  "name": "kilks shitty themes",
+  "description": "themes for valenced i think",
   "plugins": {
     "com.example.always-errors": {
       "name": "Always Errors",
