@@ -1,4 +1,3 @@
-
 /// <reference types="@valenced/themes-api" />
 
 export default plugin({
@@ -172,7 +171,7 @@ export default plugin({
                 },
             }),
             background: {
-                path: 'assets/seal-clap.gif',
+                path: 'assets/seal-clap_1796049360581.gif',
                 opacity: 0.35,
                 blur: 2,
                 dimming: 0.25,
